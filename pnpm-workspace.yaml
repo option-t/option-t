@@ -7,7 +7,7 @@ catalog:
   '@typescript-eslint/eslint-plugin': ^8.70.0
   '@typescript-eslint/parser': ^8.74.0
   '@typescript/typescript6': ^6.0.2
-  ava: ^8.4.0
+  ava: ^8.5.0
   eslint: ^10.15.0
   eslint-config-prettier: ^10.1.8
   eslint-config-turbo: ^2.11.13
