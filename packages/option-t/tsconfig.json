@@ -12,6 +12,9 @@
             "ES2022.Error",
         ],
 
+        // We prefer a transparent code which is mapping to a output code directly.
+        "erasableSyntaxOnly": true,
+
         "diagnostics": true,
         "noEmit": false,
         "rootDir": "${configDir}/src",
