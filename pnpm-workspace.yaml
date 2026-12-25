@@ -17,7 +17,7 @@ catalog:
   globals: ^17.14.0
   prettier: ^3.10.1
   turbo: ^2.11.13
-  typescript: 7.0.2
+  typescript: ~7.1.2
 
 catalogs:
   # Workaround some packages' `peerDependencies` which specify `typescript` to `*` but they only work with `^6`.
