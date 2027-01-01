@@ -10,13 +10,13 @@ catalog:
   ava: ^8.6.1
   eslint: ^10.16.0
   eslint-config-prettier: ^10.2.0
-  eslint-config-turbo: ^2.11.13
+  eslint-config-turbo: ^2.11.17
   eslint-import-resolver-typescript: ^4.4.5
   eslint-plugin-import-x: ^4.20.4
   expect-type: ^1.4.0
   globals: ^17.15.1
   prettier: ^3.10.3
-  turbo: ^2.11.13
+  turbo: ^2.11.17
   typescript: ~7.1.2
 
 catalogs:
