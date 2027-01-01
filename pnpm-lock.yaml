@@ -187,8 +187,8 @@ catalogs:
       specifier: ^10.0.1
       version: 10.0.1
     '@reflink/reflink':
-      specifier: ^0.1.19
-      version: 0.1.19
+      specifier: ^0.1.20
+      version: 0.1.20
     '@typescript-eslint/eslint-plugin':
       specifier: ^8.74.0
       version: 8.74.0
@@ -248,7 +248,7 @@ importers:
         version: link:packages/tools
       '@reflink/reflink':
         specifier: 'catalog:'
-        version: 0.1.19
+        version: 0.1.20
       ava:
         specifier: 'catalog:'
         version: 8.6.1
@@ -494,60 +494,60 @@ packages:
     resolution: {integrity: sha512-oGB+UxlgWcgQkgwo8GcEGwemoTFt3FIO9ababBmaGwXIoBKZ+GTy0pP185beGg7Llih/NSHSV2XAs1lnznocSg==}
     engines: {node: '>= 8'}
 
-  '@reflink/reflink-darwin-arm64@0.1.19':
-    resolution: {integrity: sha512-ruy44Lpepdk1FqDz38vExBY/PVUsjxZA+chd9wozjUH9JjuDT/HEaQYA6wYN9mf041l0yLVar6BCZuWABJvHSA==}
+  '@reflink/reflink-darwin-arm64@0.1.20':
+    resolution: {integrity: sha512-itAtKVVzMEF2/10SkxI4iQlgcsTiBnyYE/cm5MN7I9fSWwH3gC6hjLIGTn+l4CIHnThvDpOJg0WdhpiD14Ynqw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@reflink/reflink-darwin-x64@0.1.19':
-    resolution: {integrity: sha512-By85MSWrMZa+c26TcnAy8SDk0sTUkYlNnwknSchkhHpGXOtjNDUOxJE9oByBnGbeuIE1PiQsxDG3Ud+IVV9yuA==}
+  '@reflink/reflink-darwin-x64@0.1.20':
+    resolution: {integrity: sha512-pLc0MZiwINrp+ggaHiQ3g7dv7B5evyK7My+ZNl1t6Yf/cOWfRfr3fs2qvclsCuwZSRJB6ifgrTHFcRvguLWbXA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@reflink/reflink-linux-arm64-gnu@0.1.19':
-    resolution: {integrity: sha512-7P+er8+rP9iNeN+bfmccM4hTAaLP6PQJPKWSA4iSk2bNvo6KU6RyPgYeHxXmzNKzPVRcypZQTpFgstHam6maVg==}
+  '@reflink/reflink-linux-arm64-gnu@0.1.20':
+    resolution: {integrity: sha512-zCKiI7oRpXlYbw/+vEcrLGdNuJgmBsVcZQVnxtVVy6fu1b+laO9/7XhmQ7prZ28z6sSJbEiZ5vrPafyJtLCbyg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@reflink/reflink-linux-arm64-musl@0.1.19':
-    resolution: {integrity: sha512-37iO/Dp6m5DDaC2sf3zPtx/hl9FV3Xze4xoYidrxxS9bgP3S8ALroxRK6xBG/1TtfXKTvolvp+IjrUU6ujIGmA==}
+  '@reflink/reflink-linux-arm64-musl@0.1.20':
+    resolution: {integrity: sha512-zHC74OP3xwwf1Di404lFjArQTXbBBkWcxBjaxpWR/Zs2xdq+pHvGqhZP/fZ+EG3JDFjtNzcn1OvRDHRwRpPuJQ==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@reflink/reflink-linux-x64-gnu@0.1.19':
-    resolution: {integrity: sha512-jbI8jvuYCaA3MVUdu8vLoLAFqC+iNMpiSuLbxlAgg7x3K5bsS8nOpTRnkLF7vISJ+rVR8W+7ThXlXlUQ93ulkw==}
+  '@reflink/reflink-linux-x64-gnu@0.1.20':
+    resolution: {integrity: sha512-MrylhYL1EOVU3B2GsMUQaqWl9Uvf+tpjGtOBQf1CVGQUmhADHIBl5XUna4XB6IIWGdmY75V3sf5w0YsPeVeHmw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@reflink/reflink-linux-x64-musl@0.1.19':
-    resolution: {integrity: sha512-e9FBWDe+lv7QKAwtKOt6A2W/fyy/aEEfr0g6j/hWzvQcrzHCsz07BNQYlNOjTfeytrtLU7k449H1PI95jA4OjQ==}
+  '@reflink/reflink-linux-x64-musl@0.1.20':
+    resolution: {integrity: sha512-VNKi9Tx+BGAwDqsn7/OFzEBpQ1fe1rKc+KLfMks11fYS9rlvGaQm5TfVJ1dNaNY+F73/VAAss/3ZRg/zrBQR3w==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@reflink/reflink-win32-arm64-msvc@0.1.19':
-    resolution: {integrity: sha512-09PxnVIQcd+UOn4WAW73WU6PXL7DwGS6wPlkMhMg2zlHHG65F3vHepOw06HFCq+N42qkaNAc8AKIabWvtk6cIQ==}
+  '@reflink/reflink-win32-arm64-msvc@0.1.20':
+    resolution: {integrity: sha512-GVJbYovrTJT3R/A57NVyMqvdb4187HSfLtrGXJ5/Yl+qIRQv+2yIHcnA4SJKFk5sBK7ebQKGqn5+D+dB+QPS9Q==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@reflink/reflink-win32-x64-msvc@0.1.19':
-    resolution: {integrity: sha512-E//yT4ni2SyhwP8JRjVGWr3cbnhWDiPLgnQ66qqaanjjnMiu3O/2tjCPQXlcGc/DEYofpDc9fvhv6tALQsMV9w==}
+  '@reflink/reflink-win32-x64-msvc@0.1.20':
+    resolution: {integrity: sha512-pBFT30D26bLwjIdBrdG/qfxxnGTfJXwgOlnrN2FEBxuookHgMdfgDAk0Qk69mlXgFWygs4kOHwl+Thsc6dh4Dg==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
 
-  '@reflink/reflink@0.1.19':
-    resolution: {integrity: sha512-DmCG8GzysnCZ15bres3N5AHCmwBwYgp0As6xjhQ47rAUTUXxJiK+lLUxaGsX3hd/30qUpVElh05PbGuxRPgJwA==}
+  '@reflink/reflink@0.1.20':
+    resolution: {integrity: sha512-Pm90Q5k13zHfqj5+xG6FuE2/SS1sfIYEfFkQyeakilswRYmOIS47I1RPZGKfYPmvv6S6aEidAE4RQg1NlhUmRQ==}
     engines: {node: '>= 10'}
 
   '@rollup/pluginutils@5.5.1':
@@ -1844,40 +1844,40 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.20.3
 
-  '@reflink/reflink-darwin-arm64@0.1.19':
+  '@reflink/reflink-darwin-arm64@0.1.20':
     optional: true
 
-  '@reflink/reflink-darwin-x64@0.1.19':
+  '@reflink/reflink-darwin-x64@0.1.20':
     optional: true
 
-  '@reflink/reflink-linux-arm64-gnu@0.1.19':
+  '@reflink/reflink-linux-arm64-gnu@0.1.20':
     optional: true
 
-  '@reflink/reflink-linux-arm64-musl@0.1.19':
+  '@reflink/reflink-linux-arm64-musl@0.1.20':
     optional: true
 
-  '@reflink/reflink-linux-x64-gnu@0.1.19':
+  '@reflink/reflink-linux-x64-gnu@0.1.20':
     optional: true
 
-  '@reflink/reflink-linux-x64-musl@0.1.19':
+  '@reflink/reflink-linux-x64-musl@0.1.20':
     optional: true
 
-  '@reflink/reflink-win32-arm64-msvc@0.1.19':
+  '@reflink/reflink-win32-arm64-msvc@0.1.20':
     optional: true
 
-  '@reflink/reflink-win32-x64-msvc@0.1.19':
+  '@reflink/reflink-win32-x64-msvc@0.1.20':
     optional: true
 
-  '@reflink/reflink@0.1.19':
+  '@reflink/reflink@0.1.20':
     optionalDependencies:
-      '@reflink/reflink-darwin-arm64': 0.1.19
-      '@reflink/reflink-darwin-x64': 0.1.19
-      '@reflink/reflink-linux-arm64-gnu': 0.1.19
-      '@reflink/reflink-linux-arm64-musl': 0.1.19
-      '@reflink/reflink-linux-x64-gnu': 0.1.19
-      '@reflink/reflink-linux-x64-musl': 0.1.19
-      '@reflink/reflink-win32-arm64-msvc': 0.1.19
-      '@reflink/reflink-win32-x64-msvc': 0.1.19
+      '@reflink/reflink-darwin-arm64': 0.1.20
+      '@reflink/reflink-darwin-x64': 0.1.20
+      '@reflink/reflink-linux-arm64-gnu': 0.1.20
+      '@reflink/reflink-linux-arm64-musl': 0.1.20
+      '@reflink/reflink-linux-x64-gnu': 0.1.20
+      '@reflink/reflink-linux-x64-musl': 0.1.20
+      '@reflink/reflink-win32-arm64-msvc': 0.1.20
+      '@reflink/reflink-win32-x64-msvc': 0.1.20
 
   '@rollup/pluginutils@5.5.1':
     dependencies:
