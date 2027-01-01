@@ -199,8 +199,8 @@ catalogs:
       specifier: ^6.0.2
       version: 6.0.2
     ava:
-      specifier: ^8.5.0
-      version: 8.5.0
+      specifier: ^8.6.1
+      version: 8.6.1
     eslint:
       specifier: ^10.16.0
       version: 10.16.0
@@ -251,7 +251,7 @@ importers:
         version: 0.1.19
       ava:
         specifier: 'catalog:'
-        version: 8.5.0
+        version: 8.6.1
       eslint:
         specifier: 'catalog:'
         version: 10.16.0
@@ -975,8 +975,8 @@ packages:
   async-sema@3.1.1:
     resolution: {integrity: sha512-tLRNUXati5MFePdAk8dw7Qt7DpxPB60ofAgn8WRhW6a2rcimZnYBP9oxHiv0OHy+Wz7kPMG+t4LGdt31+4EmGg==}
 
-  ava@8.5.0:
-    resolution: {integrity: sha512-b3QZLx0R6vziwOZFhXySwu8rt/6UKmhCkjV1m7GlibzG2I1jXbHTZdbtvXUHbIDyPphMuC6AuHGZ6l5++QNklg==}
+  ava@8.6.1:
+    resolution: {integrity: sha512-wb4Umq4es7RXDt0tFjEAWQ3MReG9THUD/z9ZzczM1H+UtCfVPg9CNPsSkUdKf81dAaHaLP9NxT9xLJfLMpCWJg==}
     engines: {node: ^22.20 || ^24.12 || >=26}
     hasBin: true
     peerDependencies:
@@ -2198,7 +2198,7 @@ snapshots:
 
   async-sema@3.1.1: {}
 
-  ava@8.5.0:
+  ava@8.6.1:
     dependencies:
       '@vercel/nft': 1.11.16
       acorn: 8.19.0
