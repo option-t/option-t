@@ -11,7 +11,7 @@ catalog:
   eslint: ^10.17.0
   eslint-config-prettier: ^10.2.0
   eslint-config-turbo: ^2.11.17
-  eslint-import-resolver-typescript: ^4.4.5
+  eslint-import-resolver-typescript: ^4.4.6
   eslint-plugin-import-x: ^4.20.4
   expect-type: ^1.4.0
   globals: ^17.15.1
